@@ -1,0 +1,20 @@
+{
+  "id": "6rGGHLcNjUPGoesuD8ZuXQ",
+  "status": "script_ready",
+  "input_files": [
+    "uploads\\dummy.docx"
+  ],
+  "result": {
+    "job_id": "6rGGHLcNjUPGoesuD8ZuXQ",
+    "n_chunks": 5,
+    "index_meta": {
+      "index_path": "fake",
+      "chunks_path": "fake",
+      "dim": 384,
+      "n_chunks": 5
+    },
+    "slides_path": "outputs\\6rGGHLcNjUPGoesuD8ZuXQ\\slides.json",
+    "script_path": "outputs\\6rGGHLcNjUPGoesuD8ZuXQ\\lecture.json"
+  },
+  "error": null
+}
