@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+venv/
+.envrc
+outputs/
+uploads/
+models/
+*.log
+*.sqlite3
+.idea/
+.vscode/

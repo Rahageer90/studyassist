@@ -1,0 +1,38 @@
+# Core deep learning (GPU/CPU handled by torch wheels)
+torch==2.4.1
+torchvision==0.19.1
+torchaudio==2.4.1
+
+# Hugging Face ecosystem
+transformers==4.44.2
+huggingface-hub==0.25.2
+sentence-transformers==3.1.1
+faiss-cpu==1.8.0
+
+# Web framework
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+
+# Config & utilities
+pydantic==2.9.2
+pydantic-settings==2.5.2
+shortuuid==1.0.13
+python-multipart==0.0.9
+numpy==1.26.4
+requests==2.32.3
+
+# Document parsing
+python-docx==1.1.2
+pymupdf==1.24.9
+
+# Media & rendering
+Pillow==10.4.0
+gTTS==2.5.3
+moviepy==1.0.3
+pyttsx3==2.90
+pydub==0.25.1
+httpx==0.25.1
+textract==1.12.3
+pypdf2==3.0.1
+
+
